@@ -1,0 +1,13 @@
+:root { --bg: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1c1c1e; } }
+html, body { background: var(--bg); } body { margin: 0; color: var(--text); }
+main, footer { max-width: var(--content-width); margin: 0 auto; padding: 32px 24px; box-sizing: border-box; }
+.prose .page-title { font-size: 32px; line-height: 1.2; margin: 0 0 18px; } .prose { min-height: 0; }
+footer { color: var(--muted); font-size: 13px; padding-top: 14px; }
+img { max-width: 100%; height: auto; } pre, .katex-display { overflow-x: auto; } .prose table { display: block; width: auto; max-width: 100%; overflow-x: auto; }
+.wikilink { color: inherit; cursor: default; border: 0; background: none; padding: 0; } .wikilink::before { content: none; } summary { cursor: pointer; } .subpage a { color: var(--link); }
+.prose a.toc-item { display: block; border: 0; } .prose a:not([href]) { color: inherit; border: 0; cursor: default; }
+details.toggle { display: block; } details.toggle > .toggle-content { display: block !important; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+@media (max-width: 600px) { main, footer { padding: 20px 16px; } .prose .page-title { font-size: 26px; } }
+@media print { footer { display: none; } }
